@@ -1,0 +1,11 @@
+PLANO 2027 - Desenvolvido por Rodrigo Kobs
+
+Arquivos do site. Todos ficam na raiz do repositório do GitHub.
+index.html      o aplicativo
+config.js       endereço e chave pública do Supabase (o único que precisa ser editado)
+supabase.js     biblioteca oficial do Supabase, licença MIT
+sw.js           faz o app abrir sem internet
+manifest.json   permite instalar no celular
+icone-192.png e icone-512.png   ícone do app
+
+Nunca coloque aqui a chave secreta do Supabase nem os arquivos .sql.
